@@ -1,0 +1,9 @@
+{
+  "name": "truf-online",
+  "version": "1.0.0",
+  "description": "Game kartu Truf multiplayer 4 pemain (server WebSocket + web client/PWA)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "BOTDELAY=3 node test.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
